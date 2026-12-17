@@ -387,6 +387,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Adobe Firefly](https://firefly.adobe.com/) — Text-to-image, generative fill and design variations trained on licensed stock and public-domain content. **Free tier · 25 generative credits/month.**
 - [Krea](https://www.krea.ai/) — Real-time AI image canvas for generating, upscaling and training style LoRAs across many models. **Free tier · 100 units/day · no commercial license on free.**
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) — Node-based desktop interface for chaining diffusion models, including FLUX and Stable Diffusion. **Open source · Local/offline · GPU with enough VRAM needed.**
+- [Fern](https://github.com/xgirls-dev/fern) — Local desktop AI studio for text-to-image and reference-image generation, with chat, video and speech workspaces. **Open source · Local/offline · MIT; model files download separately and hardware requirements vary (Windows package includes OpenVINO for supported Intel GPUs, with Linux and macOS Apple Silicon previews).**
 
 ### AI photo editing, upscaling, restoration and background removal
 
@@ -475,6 +476,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Plainsay](https://plainsay.app/) — Native Mac push-to-talk dictation using WhisperKit or FluidAudio Parakeet, placing text at the cursor or on the clipboard. **Free · Open source · Local/offline after model download · no account in Local mode · 10 minutes per recording · macOS 14+ on Apple silicon · optional paid Cloud at $4/month.**
 - [Whisper AI](https://whisperai.dev/offline-audio-to-text) — Transcribes audio and video in the browser with editable timestamps and SRT and WebVTT export. **Free tier · Local/offline · no account for local mode · up to 20 minutes and 200 MB per file · first run downloads a model · optional Pro cloud features are paid.**
 - [Pepys Transcribe](https://pepys.co/) — Converts audio and video recordings to editable transcripts with timestamps and subtitle exports. **Free credits · 60 minutes once on signup, no card · credits never expire · optional speaker labels use 1.5× credits.**
+- [Cadenza](https://github.com/DragonKingIO/Cadenza-voice) — macOS dictation app that inserts on-device speech at the cursor when you hold the left Option key, with a vocabulary for names and technical terms. **Open source · Local/offline · MIT; macOS 14+ on Intel or Apple silicon, a model download is required (~164 MB for SenseVoice), the current preview is not notarized, and optional cloud providers use your own keys.**
 
 ### AI website and application builders
 
@@ -601,6 +603,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [RAGFlow](https://github.com/infiniflow/ragflow) — RAG engine with deep document understanding that turns messy files into grounded, cited answers. **Free · Open source · Self-host free; managed cloud paid.**
 - [GraphRAG](https://github.com/microsoft/graphrag) — Microsoft library that graphs your corpus so LLMs can answer global questions over many documents. **Free · Open source · Indexing cost in LLM tokens can be significant.**
 - [txtai](https://github.com/neuml/txtai) — Embeddings database combining vector search, SQL, graphs and LLM workflows in one API. **Free · Open source · Runs fully self-hosted with local embedding models.**
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) — Python CLI that verifies NeoMundi AI evidence archives, detached attestations and OpenTimestamps proofs offline, with a specification and conformance corpus. **Open source · Local/offline · Apache-2.0; optional dependencies are needed for signature and timestamp checks, and integrity verification does not establish the truth of an AI answer.**
 
 ### AI deployment, serving and hosting
 <!-- verified: 2026-10-16 -->
@@ -1028,6 +1031,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Kanboard](https://github.com/kanboard/kanboard) — Self-hosted kanban board with a simple workflow model. **Open source · MIT; project in maintenance mode.**
 - [todo.txt](https://github.com/todotxt/todo.txt) — Plain-text task management format with free CLI apps; task files stay local. **Open source · Local/offline · GPL-3.0.**
 - [Taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior) — MIT command-line task manager that stores your to-do list in local plain-text files. **Open source · Local/offline.**
+- [Standup Tools](https://standup.tools/) — Facilitates live team standups with a shared speaker lineup and optional task-tracker boards. **Free tier · unlimited names-only standups without an account; 5 tracker standups (host account required) and 1 collaborative retro per team each month; all Team features are free through 15 Jan 2027.**
 
 ### Time tracking, focus and distraction control
 <!-- verified: 2026-10-16 -->
@@ -1151,6 +1155,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Rapper Name Generator](https://rappernamegenerator.com/) — Combines a seed, style and name format into eight rap-name ideas, with a local shortlist and TXT download. **Free · no account · browser-based combinations, not an LLM · favorites stay on the device; names need independent trademark checks.**
 - [UGC Script and Prompt Editor](https://aivideoads.app/tools/ugc-prompt-generator) — Turns approved product facts into three editable ad-script starters and video prompts, then copies or downloads the text locally. **Free · no account or generation credits for this browser template editor · outputs text only, not a finished video.**
 - [Nail Art Preference Brief](https://nailartlibrary.com/nail-art-generator/) — Combines six nail-art preferences into a copyable or downloadable text brief for a discussion with a nail technician. **Free · no account, name, email or WhatsApp needed for local copy/TXT · text brief only, not an image generator or suitability check.**
+- [Pseudo Generator](https://pseudo-generator.com/) — Generates batches of up to 50 gamer, elite, dark, cute or funny usernames with optional digits and click-to-copy. **Free · no account · ad-supported.**
 
 ### Presentations and slide decks
 <!-- verified: 2026-10-16 -->
@@ -1197,6 +1202,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Wrapped Me](https://wrappedme.com/) — Turns six highlights you write, or a short recap you paste from ChatGPT, into editable year-in-review cards exported as square, story or landscape PNGs. **Free · no account required · small wrappedme.com watermark on every card.**
 - [PROMLABAI](https://promlabai.com/) — Browser image editor with layers, lettering, creative effects, Real-ESRGAN restoration and PNG export. **Free · proprietary browser editor · FLUX.2 generation needs a compatible user-supplied GPU and one-time setup · public 3D Studio preview is read-only; editing needs owner authorization.**
 - [Photo Timestamp](https://www.timestamp.fit/) — Places a visible capture date on a JPEG copy for sharing or printing, using the camera's EXIF date when available. **Free tier · up to five photos per batch, individual JPEG downloads at original pixel dimensions, no watermark · replacing an existing camera date and ZIP batch downloads require Pro.**
+- [Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/) — Compares JPEG capture times with Google Photos Takeout JSON timestamps locally and exports a CSV of date differences and missing metadata. **Free · no account · JPEG-only and up to 10,000 files per unzipped folder; reads only the first 512 KiB of each JPEG and 1 MiB of each JSON; optional paid migration planning is separate.**
 
 ### Vector graphics and illustration
 <!-- verified: 2026-10-16 -->
@@ -1232,6 +1238,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Fontjoy](https://fontjoy.com/) — Generates balanced font pairings with a one-click matching tool. **Free · web-based.**
 - [The League of Moveable Type](https://www.theleagueofmoveabletype.com/) — Open-source type foundry releasing well-crafted free typefaces. **Open source.**
 - [CursivePal](https://cursivepal.com/) — Compares a name or phrase across script typefaces, then exports the lettering as a transparent PNG or SVG. **Free · no account · characters outside a typeface's glyph coverage fall back to system text · each font specimen links to its own licence.**
+- [Font Picker](https://font-picker.com/) — Previews Google Fonts with sample text and copies the CSS for a chosen family, and generates styled Unicode text for social profiles. **Free · no account · ad-supported; Unicode styles depend on each platform's font support.**
 
 ### Colour palettes, icons and illustrations
 <!-- verified: 2026-10-16 -->
@@ -1256,6 +1263,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Who Can Use](https://whocanuse.com) — Contrast checker that scores a colour pair against diverse vision types: age, colour blindness, sunlight. **Open source.**
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker) — Checks foreground and background colour pairs against WCAG AA and AAA ratios with pass or fail results. **Free.**
 - [Khroma](https://www.khroma.co) — AI colour tool that learns your preferences and generates unlimited custom palettes in the browser. **Free.**
+- [Color Palette](https://color-palette.net/) — Generates five-colour complementary, analogous, triadic, monochromatic or random palettes with per-colour locks and HEX/RGB copying. **Free · no account · ad-supported.**
 
 ### Stock photos, video and music
 
@@ -1312,6 +1320,8 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [itch.io](https://itch.io/) — Platform for distributing, selling and discovering indie games plus free dev tools and assets. **Free tier · sales carry itch.io's revenue share.**
 - [Chirpdeck](https://chirpdeck.pages.dev/) — Tunes pitch, length and brightness for 12 game cues and exports a single WAV or a ZIP of three pitches for a pickup streak. **Free · Local/offline · no account required · 48 kHz, 16-bit mono WAV exports · free for commercial games without credit; not for redistribution as a sound library · Pocket 72 is a separate preview-only pack.**
 - [Terra](https://github.com/RealityFork/terra) — TypeScript 3D engine for building WebGPU games with scene examples, test instructions and an API index for coding agents. **Open source · MIT engine · public alpha · rendering requires WebGPU · bundled media have separate terms.**
+- [Pixel Hotbar](https://agents.reseorch-ai.com/pixel-hotbar) — Builds a one- to eight-slot Godot 4.3+ pixel-art hotbar scene from 100 icons and exports the project files as a local ZIP. **Free · no account or uploads · commercial use allowed in projects, but icons cannot be redistributed as standalone assets; optional paid icon packs are separate and the live builder needs JavaScript.**
+- [AI Game Dev Assistant](https://github.com/DragonKingIO/ai-game-dev-assistant) — Agent Skill and Python CLI that lets coding agents build and test games, export Godot projects, check WebGL interactions and generate sound effects locally. **Open source · MIT; macOS or Linux with Git and Python 3.12+; engine builds need matching editors/export templates and optional Colab jobs use your own paid compute.**
 
 ## Video, Audio and Streaming
 
@@ -1331,6 +1341,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [VHS Filter](https://vhsfilter.com/) — Adds VHS tape effects to photos and short videos in the browser. **Free · video exports up to 1280 pixels wide; no watermark.**
 - [Valmera Color Grader](https://valmera.io/tools/color-grade-video) — Applies a look to a local clip in the browser and exports the grade as a reusable 3D .cube LUT for other editors. **Free · no signup · local export limited to 2 minutes and 1920 px on the long edge · Valmera's hosted AI editing agent requires a subscription.**
+- [SpokesX Short-Form Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) — Previews 9:16 TikTok, Instagram Reels and YouTube Shorts safe zones, presenter eye-line framing, caption-fold truncation and 16:9 player clearance in the browser. **Free · no signup · includes a copyable Markdown QA checklist and runs client-side; SpokesX's separate hosted AI video generation studio requires a paid subscription.**
 
 ### Screen recording and live streaming
 <!-- verified: 2026-10-16 -->
@@ -1349,6 +1360,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) — Creates, syncs, translates and converts subtitles with waveform display and OCR repair. **Open source · primarily a Windows build.**
 - [Free Video Converter](https://free-video-converter.web-free.site/) — Converts MOV, MKV, WebM, AVI and MP4 files to MP4 inside the browser with ffmpeg.wasm; no upload, no account. **Free · Local/offline processing · ad-supported.**
 - [MediaTranscode2](https://mediatranscode.vercel.app/) — Converts MP4, MOV and MKV clips to MP4 and lets guests preview and download the output. **Free · guest access · server uploads up to 750 MiB and one hour · clips up to 100 MiB and ten minutes can be compressed on-device; larger jobs use a shared FFmpeg queue.**
+- [Caption Proof](https://proofwork-desk.pages.dev/captions/) — Replaces one recurring phrase or name in a single UTF-8 SRT file with per-cue review and exports a copy that keeps the original timestamps. **Free tier · no account · one SRT up to 2 MB and one replacement pair per pass; batch editing for multiple files is a separate paid edition.**
 
 ### Audio editing, music production and podcasting
 <!-- verified: 2026-10-16 -->
@@ -1368,6 +1380,11 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [StudioCalcs](https://studiocalcs.com/) — Calculates tempo-synced delay and pre-delay, room RT60 estimates and uncompressed audio file sizes in the browser. **Free · no account or installation required · RT60 is a formula-based estimate.**
 - [LyricCut](https://lyriccut.app/) — Select lines of time-synced lyrics to cut a local recording in the browser, then export the selection as MP3 or WAV. **Free · no account or audio upload required · needs an LRC file or manually synced lines.**
 - [Klakk Keyboard Sound Preview](https://tryklakk.com/en/keyboard-sounds/) — Taps two sound packs in turn to compare how the same A key sounds across 14 options. **Free · browser playback only · no account · does not change keyboard sounds in other apps; the Mac and Windows apps are separate paid products with a three-day trial.**
+- [RemoveBackgroundMusic](https://removebackgroundmusic.com/) — Reduces background music in a short video or audio clip to isolate dialogue, with the free dialogue-only mode running locally in the browser. **Limited free · no account · MP4 or WAV only, 1–60 seconds and up to 64 MiB; ambience-preserving Advanced mode is paid.**
+- [AI Stem Splitter](https://ai-stem-splitter.com/) — Splits a song stored locally into vocals, drums, bass and other stems in the browser. **Limited free · no account · one track at a time, up to 60 seconds and 100 MB; longer or batch jobs and faster queues are paid.**
+- [Left and Right Sound Test](https://leftrightsoundtest.com/) — Plays 440 Hz tones, stereo sweeps or spoken cues through left, right or both channels to check headphone, earbud and speaker routing. **Free · no account or microphone access required · browser playback is a listening check, not a calibrated measurement.**
+- [Tap Tempo](https://tap-tempo.net/) — Measures a song's tempo in BPM by clicking or pressing Space in rhythm, with average, minimum and maximum readings and a genre hint, plus a companion note-to-frequency converter. **Free · no account · ad-supported; tap reading is about ±2 BPM after 8–12 steady taps.**
+- [WordCut](https://zzgtylor.github.io/WordCut/) — Transcript-based audio and video editor that deletes spoken retakes, shortens pauses and exports edited MP4, audio or captions. **Open source · Local/offline · MIT; local transcription needs a 65–101 MB model download, optional Gemini transcription sends audio to Google with your own key, and long recordings depend on browser memory.**
 
 ### Media players
 
@@ -1412,6 +1429,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [ThumbsPDF](https://thumbspdf.com/) — Browser PDF suite for merging, compressing, splitting, signing, redacting, OCR, translation and Office conversions with processing on the device. **Free · Local/offline · no account or watermark · OCR and translation tools download a model on first use · the site uses Google Analytics and Microsoft Clarity.**
 - [ProofCove](https://proofcove.pages.dev/proof-sheet/) — Creates a fillable client approval PDF with artwork, shop branding and a single decision for the entire revision. **Free tier · local PDF creation without signup or watermark · up to three PDF pages or one image, 40 MB per file · hosted review workflow has a separate free one-job limit and optional Studio plan.**
 - [Get Compress PDF to 200KB](https://getcompresspdfto200kb.com/compress-pdf-to-200kb/) — Compresses PDFs in the browser toward a fixed 200,000-byte target and reports the actual result size before download. **Free · no account for compression · best-effort output can exceed the target; review every page and the receiving form's requirements.**
+- [PdfTableKit](https://pdftablekit.com/) — Selects tables in selectable-text PDFs, lets you proofread the extracted grid against the source page and exports XLSX in the browser. **Free tier · no account · 3 text pages per UTC day and up to 12 MB per file; no OCR for image-only scans; one-time page packs are paid.**
 
 ### OCR and document scanning
 <!-- verified: 2026-10-16 -->
@@ -1463,6 +1481,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [ThumbsPhoto](https://thumbsphoto.com/) — Browser photo toolkit for background removal, compression, resizing, format conversion, cropping, upscaling and image-to-text with processing on the device. **Free · Local/offline · no account or watermark · AI tools download a model on first use · the site uses Google Analytics and Microsoft Clarity.**
 - [DataHub HEIC to JPG](https://datahub.ac.cn/tools/heic-to-jpg/) — Converts multiple HEIC photos to JPG in the browser and downloads the results together in one ZIP. **Free · no account required · processed in the browser.**
 - [AVIFCrate](https://avifcrate.com/) — Batch-converts 8-, 10- and 12-bit AVIF images to JPEG in the browser, with quality and background controls. **Free · Local/offline · HDR becomes 8-bit JPEG; animated AVIF exports its first frame.**
+- [Picslimly](https://picslimly.com/) — Local browser image toolkit for compressing PNG, JPEG and WebP images to target sizes from 20 KB to 2 MB, resizing, converting formats, batch ZIP/Base64, transparent signature PNGs and a local watermark remover. **Free · Local/offline · no account or uploads; very large images depend on device memory.**
 
 ### QR codes, barcodes and text tools
 <!-- verified: 2026-10-16 -->
@@ -1511,6 +1530,15 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Vodka GTA Hardware Checker](https://vodkagta.com/#checker) — Uses GPU family, VRAM, CPU instruction support and operating system to suggest starting graphics settings for the Vodka compatibility layer. **Free tier · no account or install for the checker · optional paid frame-time analysis is separate.**
 - [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) — Estimates eBay selling fees, net profit, margin and break-even price for the US, UK and Germany. **Free · manual calculator is unlimited and requires no account; optional live sold-price lookups share a five-search daily allowance.**
 - [MyDramaDB KST Converter](https://mydramadb.com/kst-converter) — Converts Korean broadcast times to and from a selected time zone and shows announced episode times with local dates. **Free · no account required.**
+- [BizGoat Late Payment Calculator](https://bizgoat.io/tools/late-payment-calculator) — Calculates daily simple interest and an optional flat late fee on an overdue invoice from the amount, rate, due date and payment date. **Free · no account · USD inputs and simple interest only; inputs are not saved, and paid BizGoat invoice tools are separate.**
+- [BizGoat Uptime Calculator](https://bizgoat.io/tools/uptime-calculator) — Converts uptime targets into allowed downtime per day, week, month, quarter and year, or turns recorded outage time into an achieved uptime percentage. **Free · no account · local calculations only; inputs are not saved and paid monitoring tools are separate.**
+- [BizGoat RICE Feature Prioritization Calculator](https://bizgoat.io/tools/feature-priority-calculator) — Scores up to 15 feature requests by reach, impact, confidence and effort and returns a ranked RICE list with CSV export. **Free · no account · single project in the browser; inputs are not saved and paid BizGoat product tools are separate.**
+- [SimpleNotionOS Revision Fee Calculator](https://scope-change-decision-builder.pages.dev/extra-revisions/) — Multiplies extra revision hours by a USD hourly rate to quote a revision fee and drafts an editable client email requesting written approval. **Free · no account · USD only; calculations stay in the browser and nothing is sent or charged; the related Notion scope tracker is paid.**
+- [Actual Ruler](https://actual-ruler.com/) — Calibrates the screen with its diagonal size or a credit-card check, then displays an on-screen ruler and click-drag measurements in centimetres, millimetres and inches. **Free · no account · ad-supported; approximate (about 1–2 mm) and requires one-time calibration.**
+- [ScopeGuard Lite](https://jisungstudio.github.io/scopeguard-lite/) — Freelance scope-creep and change-order calculator that turns contract value, hourly rate and extra requests into a creep percentage, unbilled amount and copy-ready client message. **Free · no account · inputs stay in the browser and the page works offline; paid ScopeGuard Studio templates are separate.**
+- [Deadline Calculator](https://deadline-calculator.com/) — Adds or subtracts business days, or counts them between two dates, using French, US or UK public-holiday calendars. **Free · no account · ad-supported; holiday calendars cover only France, the US and the UK.**
+- [LotMargin](https://lotmargin.appreciativebeetle128.chatgpt.site/) — Finds the lowest bundle price and largest whole-percent discount that preserve a target margin after packing, shipping and selling fees. **Free · no login · single bundle in USD with inputs kept in the browser; estimates exclude taxes and returns, and the $9 offline batch edition is on a waitlist.**
+- [WoodCutCalc](https://woodcutcalc.com/) — Optimizes 4×8 sheet and linear lumber cut lists with blade kerf, grain direction and PDF cut sheets, alongside board-foot, stair, cabinet, shelf-sag, miter and epoxy calculators. **Free · no account · core local calculators, CSV paste imports and vector PDF/part-label exports are free with unlimited runs; cloud sync and batch shop packets are paid.**
 
 ### Developer web utilities
 <!-- verified: 2026-10-16 -->
@@ -1525,6 +1553,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [OmniMice](https://omnimice.com/) — 30 browser tools covering local EXIF/GPS/PDF metadata scrubbing, CSV cleaning, Parquet DuckDB SQL, audio waveform trimming, laser kerf SVG box generation, SVG-to-STL extrusion and cost calculators. **Free · Local/offline for 28 tools · no signup or uploads · ad-supported.**
 - [ColdData API Cost Calculators](https://data.coldstack.dev/compare/email-apis) — Interactive developer API pricing calculators comparing verified published tiers across 11 email APIs, 9 frontier LLM providers and 7 web scraping/search APIs, plus a no-login read-only MCP endpoint. **Free tier · interactive calculators, 3-row previews and MCP queries are permanently free · optional full CSV/JSONL downloads are paid.**
 - [AutoCat](https://autocatsol.com/dev/) — Browser-only developer utilities (JWT and Base64 decoders, JSON formatter and diff, regex tester, cron parser, SQL formatter, PDF page tools) that run in the tab. **Free · no account, wallet connection or file upload · pasted tokens and files stay in the browser · the same site also hosts a free Solana token scanner that reads public chain data.**
+- [Screen Issues](https://www.screenissues.com/en/screen-test) — Runs full-screen solid colours, gradients, grid and motion patterns in the browser to check for dead or stuck pixels, bright spots and backlight bleed. **Free · no account or download · visual check only, not a calibration or repair tool; includes a photo evidence mode.**
 
 ### Archiving, compression and extraction
 <!-- verified: 2026-10-16 -->
@@ -1630,6 +1659,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Lynis](https://cisofy.com/lynis/) — Command-line security auditing tool that scans Linux and macOS hosts and reports hardening improvements. **Free · Open source · Local/offline · Community edition free; compliance reporting and enterprise support paid.**
 - [O&O ShutUp10](https://www.oo-software.com/en/shutup10) — Portable freeware that gathers Windows 10 and 11 privacy settings so telemetry and data sharing can be disabled. **Free · Local/offline · Apply at your own risk; paid Premium re-enforces settings after updates.**
 - [antiRea](https://github.com/dankezo/antiRea) — Server-side TypeScript library that meters distinct records per authenticated account and flags coordinated automated collection for review. **Open source · MIT · requires integration into a backend you operate · nothing is blocked by default.**
+- [Check My Password](https://check-my-password.com/) — Scores password strength from 0 to 100, estimates crack time, flags missing character classes and common passwords, and generates a strong random password. **Free · no account · ad-supported; the checker script runs locally in the browser and the crack-time estimate is educational only.**
 
 ## Computer and Operating-System Utilities
 
@@ -1808,6 +1838,8 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [TheoremOS Lean 4 practice](https://app.theoremos.top/practice.html?lang=en) — Compare two proofs about adding zero and replay how Lean checks a repair. **Free · saved replay · no account or API key required.**
 - [Jingxuan Fuye — Side-Project Direction Check](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) — Five-question quiz that maps your time, budget, skills and customer access to three side-project directions with linked case notes. **Free · no login · Simplified Chinese · rule-based, not an earnings test · the site records usage events and some linked case posts sit in a paid community.**
 - [RhythmDictation](https://rhythmdictation.com/) — Browser rhythm-dictation trainer: listen to two-bar 4/4 rhythms, notate them on paper and check the solution, with metronome, interval and piano tools on the same site. **Limited free · quarter-note dictations work without an account; harder levels need the paid Maestro plan.**
+- [Maze Creator](https://maze-creator.com/) — Generates printable mazes from 5×5 to 50×50 with Easy, Medium or Hard difficulty, optional solution paths and PNG export in the browser. **Free · no account · ad-supported.**
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Builds and load-tests 3D railway bridges in the browser with stress-colour physics, slow-motion failure replays, 60 levels, a sandbox and a built-in level editor. **Free · runs in browser with no account · ad-supported and also available on Google Play.**
 
 ### Tutoring and homework help
 <!-- verified: 2026-10-16 -->
@@ -1865,6 +1897,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [WorkinVirtual Remote Application Tracker](https://workinvirtual.com/remote-application-tracker/) — Keeps a browser-local list of job applications, with a status for each and follow-up notes. **Free · no account · entries stay in the current browser and are lost when its site data is cleared.**
 - [PrepPlease Interview Invitation Reply Generator](https://prepplease.com/interview-invitation-reply/) — Drafts an editable email to accept an interview, propose another time or ask for missing details. **Free · no account · you send the email yourself.**
 - [Job Search, with Receipts](https://github.com/alfiezgx-dev/job-search-skills) — Compares two career paths from one anonymous task and tries a fictional work sample in English or Chinese. **Free · Open source · MIT · browser exercise needs JavaScript · optional full CV and job search workflow needs a compatible assistant, which may have its own costs.**
+- [Cover Letter Generator](https://cover-letter-generator.com/) — Fills three cover-letter templates (Professional, Modern, Creative) from a form with your details and copies, prints or exports the letter as text. **Free · no account · ad-supported; template-based rather than AI-written.**
 
 ### Accessibility and assistive technology
 <!-- verified: 2026-10-16 -->
@@ -1922,6 +1955,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) — Directory of software you can run on your own server instead of paying a vendor. **Open source.**
 - [LinuxLinks](https://www.linuxlinks.com/) — Directory of Linux software, alternatives and hidden gems across categories. **Free.**
 - [Stack Credits](https://creditable.vc/startup-credits-by-stack) — Checks npm and Python dependency files in the browser, groups matches by provider and links to startup credit programs. **Free · no account or upload · 250 package names across 48 programs · up to 24 files and 512 KiB each · eligibility checked separately.**
+- [GitSteam](https://gitsteam.51winwin.com/en/) — Bilingual directory that showcases creative GitHub projects with demos, guides and charts, saving favourite projects to a browser-local or synced wishlist. **Free · browsing and official download links need no account; sign in to sync saved projects across devices.**
 
 ### Health, finance and everyday organization
 <!-- verified: 2026-10-16 -->
